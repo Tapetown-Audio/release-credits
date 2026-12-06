@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Release Credits Formatter &amp; MusicAlbum JSON-LD Generator | Tapetown Studio</title>
+<meta name="description" content="Free browser-local tool for bands and engineers. Enter release credits once to generate Bandcamp, YouTube, DistroKid/TuneCore/CD Baby/Amuse checklists, press sheets, MusicBrainz/Discogs cheat-sheets, and Schema.org MusicAlbum JSON-LD.">
+<link rel="canonical" href="https://credits.tapetownstudio.com/">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tapetown Studio">
+<meta property="og:title" content="Release Credits Formatter &amp; MusicAlbum JSON-LD Generator">
+<meta property="og:description" content="Enter album or live-session credits once. Generate Bandcamp, YouTube, distributor checklists, press one-sheets, MusicBrainz/Discogs cheat-sheets, and valid MusicAlbum JSON-LD locally in your browser.">
+<meta property="og:url" content="https://credits.tapetownstudio.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Release Credits Formatter &amp; MusicAlbum JSON-LD Generator | Tapetown Studio">
+<meta name="twitter:description" content="Browser-local release credits validator, formatter, and Schema.org MusicAlbum JSON-LD generator. Zero accounts, zero uploads.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hanken-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.tapetownstudio.com/#organization",
+      "name": "Tapetown Studio",
+      "alternateName": ["Tapetown", "TapeTown"],
+      "url": "https://www.tapetownstudio.com/",
+      "logo": "https://static.wixstatic.com/media/e386b1_4312bd4026a142abb2116891d058d692~mv2.png",
+      "description": "Independent mixing, mastering, and live recording studio in Denmark with a mix studio in central Aarhus, a recording studio on Djursland, and The Reserve at Friland on Djursland inside Mols Bjerge National Park opening in 2027.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Aarhus",
+        "addressCountry": "DK"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@Tapetown",
+        "https://www.instagram.com/_tapetown_/",
+        "https://www.facebook.com/Tapetown/",
+        "https://www.discogs.com/label/1115952-Tapetown-Studio",
+        "https://www.wikidata.org/wiki/Q141609879",
+        "https://musicbrainz.org/place/3ca874cb-f20a-45b9-a1b9-62f84a5beb29"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.tapetownstudio.com/#rasmus-bredvig",
+      "name": "Rasmus Bredvig",
+      "jobTitle": "Producer and mixing engineer",
+      "url": "https://www.tapetownstudio.com/rasmus-bredvig",
+      "sameAs": [
+        "https://orcid.org/0009-0009-3449-3097"
+      ],
+      "worksFor": { "@id": "https://www.tapetownstudio.com/#organization" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.tapetownstudio.com/#gustav-scheel",
+      "name": "Gustav Scheel",
+      "jobTitle": "Mixing and mastering engineer",
+      "url": "https://www.tapetownstudio.com/gustav-scheel",
+      "worksFor": { "@id": "https://www.tapetownstudio.com/#organization" }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://credits.tapetownstudio.com/#app",
+      "name": "Release Credits Formatter & MusicAlbum JSON-LD Generator",
+      "url": "https://credits.tapetownstudio.com/",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any (Web Browser)",
+      "browserRequirements": "Requires a modern web browser with JavaScript enabled",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Free browser-local tool for independent artists, record labels, and audio engineers to enter release credits once and generate Bandcamp, YouTube, distributor, press one-sheet, MusicBrainz/Discogs, and Schema.org MusicAlbum JSON-LD outputs.",
+      "featureList": [
+        "ISRC syntax and duplicate code validation (CC-XXX-YY-NNNNN)",
+        "12-digit UPC-A and 13-digit EAN-13 GS1 check-digit validation",
+        "Bandcamp album and track credits block",
+        "YouTube description credits block with clickable URLs",
+        "Distributor submission checklist for DistroKid, TuneCore, CD Baby, and Amuse",
+        "Press release and one-sheet credits block",
+        "MusicBrainz and Discogs relationship cheat-sheet",
+        "Valid Schema.org MusicAlbum and MusicRecording JSON-LD with zero empty fields",
+        "Portable local release-credits.json project export and import"
+      ],
+      "publisher": { "@id": "https://www.tapetownstudio.com/#organization" },
+      "author": { "@id": "https://www.tapetownstudio.com/#organization" }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://credits.tapetownstudio.com/#source",
+      "name": "@tapetown-audio/release-credits",
+      "codeRepository": "https://github.com/tapetown-audio/release-credits",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": "JavaScript",
+      "runtimePlatform": "Browser and Node.js",
+      "version": "1.0.0",
+      "author": [
+        { "@id": "https://www.tapetownstudio.com/#rasmus-bredvig" },
+        { "@id": "https://www.tapetownstudio.com/#gustav-scheel" },
+        { "@id": "https://www.tapetownstudio.com/#organization" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credits.tapetownstudio.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is my release data uploaded to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All validation and formatting runs locally in your browser. Nothing is sent to a server, and the page loads zero accounts, tracking cookies, or analytics scripts. You can save and reload portable release-credits.json files directly on your own computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do mixing and mastering engineers disappear from streaming services and press reviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Distributors hide engineering credit fields behind secondary menus (such as DistroKid's post-upload Credits page), Spotify does not consistently display mixing or mastering fields from DDEX feeds, and press releases often omit studio roles. In Tapetown Studio's audit of 328 independent music press articles, only 3% of live-session articles (8 of 214) and 21% of record articles (22 of 103) named an engineer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which streaming services actually show mixing and mastering credits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apple Music (View Credits) and Tidal (Credits) display Producer, Recording Engineer, Mixing Engineer, Mastering Engineer, Assistant Engineer, and Performers when submitted via your distributor. Spotify (Show Credits) reliably surfaces Performed by, Written by, and Produced by, so entering full engineering roles still matters for Apple Music, Tidal, MusicBrainz, and future DSP updates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I paste the generated Schema.org MusicAlbum JSON-LD?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn on the script tag wrapper option on the Schema.org JSON-LD tab and paste the block into the custom head or HTML embed code of your release page on Wix, Squarespace, WordPress, or Bandzoogle. Every empty field is omitted automatically so the markup validates cleanly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the ISRC and UPC validator check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The validator checks standard ISRC syntax (CC-XXX-YY-NNNNN), flags duplicate ISRCs across tracks, verifies the GS1 Modulo-10 check digit on 12-digit UPC-A and 13-digit EAN-13 barcodes, checks calendar validity on YYYY-MM-DD dates, and rejects malformed or unsafe URLs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the same engine from the command line or in a studio portal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The core library is published under the MIT License as @tapetown-audio/release-credits on GitHub and includes zero-dependency ESM modules, TypeScript definitions, and a release-credits CLI binary that reads and writes the same release-credits.json project file."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">skip to the content</a>
+<div class="page">
+<div class="wrap">
+
+<header class="site-head">
+  <div>
+    <a class="site-name" href="/">Release Credits Formatter</a>
+    <div class="tagline">enter credits once for bandcamp, youtube, distributors, press, and json-ld</div>
+  </div>
+  <nav class="site-nav" aria-label="Main">
+    <a href="#content">formatter</a>
+    <a href="#outputs-section">outputs</a>
+    <a href="#credits-guide">guide</a>
+    <a href="#faq">faq</a>
+  </nav>
+</header>
+
+<main id="content">
+<section class="block lead" aria-labelledby="tool-heading">
+  <h1 class="intro" id="tool-heading">Format release credits once for every platform, press sheet, and search engine.</h1>
+  <p class="sub-intro">Fill in your album, EP, single, or live session once. Validates ISRCs, UPC/EAN check digits, dates, and URLs, then builds ready-to-paste credits for Bandcamp, YouTube, DistroKid/TuneCore/CD Baby/Amuse, press one-sheets, MusicBrainz/Discogs, and Schema.org MusicAlbum JSON-LD.</p>
+
+  <div class="controls-row" role="toolbar" aria-label="Project actions">
+    <button type="button" class="btn btn-primary" id="load-example-ep-btn">Load example indie EP</button>
+    <button type="button" class="btn" id="load-example-live-btn">Load live session example</button>
+    <button type="button" class="btn" id="import-json-btn">Import .json</button>
+    <button type="button" class="btn" id="export-json-btn">Save release-credits.json</button>
+    <button type="button" class="btn btn-danger" id="clear-form-btn">Clear</button>
+    <input type="file" id="import-json-input" accept=".json,application/json" hidden>
+    <span class="status-flash" id="project-status" aria-live="polite"></span>
+  </div>
+
+  <p class="privacy-note">Runs 100% locally in your browser. Zero accounts, zero server uploads, zero tracking cookies. Drafts auto-save in your browser's local storage only.</p>
+
+  <form id="credits-form" class="form-stack" novalidate>
+    <fieldset class="fieldset-card">
+      <div class="fieldset-head">
+        <h2 class="fieldset-title">1. Release Details</h2>
+        <span class="small muted">Core release identifiers</span>
+      </div>
+      <div class="field-grid cols-2">
+        <div class="field">
+          <label for="artistName">Artist name *</label>
+          <input id="artistName" name="artistName" type="text" placeholder="Paper Harbour" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="artistUrl">Artist URL</label>
+          <input id="artistUrl" name="artistUrl" type="url" placeholder="https://yourband.bandcamp.com/" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="releaseTitle">Release title *</label>
+          <input id="releaseTitle" name="releaseTitle" type="text" placeholder="Harbour Lights" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="releaseType">Release type</label>
+          <select id="releaseType" name="releaseType">
+            <option value="Album">Album</option>
+            <option value="EP">EP</option>
+            <option value="Single">Single</option>
+            <option value="Live Session">Live Session</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="releaseDate">Release date (YYYY-MM-DD)</label>
+          <input id="releaseDate" name="releaseDate" type="text" placeholder="2026-10-16" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="upc">UPC / EAN barcode (12 or 13 digits)</label>
+          <input id="upc" name="upc" type="text" placeholder="198026410238" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="labelName">Record label</label>
+          <input id="labelName" name="labelName" type="text" placeholder="Self-released or label name" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="labelUrl">Label URL</label>
+          <input id="labelUrl" name="labelUrl" type="url" placeholder="https://label.example.com/" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="releaseUrl">Release URL (Bandcamp / official page)</label>
+          <input id="releaseUrl" name="releaseUrl" type="url" placeholder="https://yourband.bandcamp.com/album/..." autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="catalogNumber">Catalog number (optional)</label>
+          <input id="catalogNumber" name="catalogNumber" type="text" placeholder="CAT-001" autocomplete="off">
+        </div>
+        <div class="field span-2">
+          <label for="artistSameAs">Artist sameAs links (MusicBrainz, Wikidata, Discogs, Bandcamp)</label>
+          <input id="artistSameAs" name="artistSameAs" type="text" placeholder="Comma-separated https:// URLs" autocomplete="off">
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset class="fieldset-card">
+      <div class="fieldset-head">
+        <h2 class="fieldset-title">2. Recording &amp; Mixing Studio</h2>
+        <span class="small muted">Used in Bandcamp, YouTube, MusicBrainz recorded at, and Schema.org locationCreated</span>
+      </div>
+      <div class="field-grid cols-2">
+        <div class="field">
+          <label for="studioName">Studio name</label>
+          <input id="studioName" name="studioName" type="text" placeholder="Tapetown Studio" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="studioUrl">Studio website URL</label>
+          <input id="studioUrl" name="studioUrl" type="url" placeholder="https://www.tapetownstudio.com/" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="studioCity">City</label>
+          <input id="studioCity" name="studioCity" type="text" placeholder="Aarhus" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="studioCountry">Country</label>
+          <input id="studioCountry" name="studioCountry" type="text" placeholder="Denmark" autocomplete="off">
+        </div>
+        <div class="field span-2">
+          <label for="studioSameAs">Studio sameAs links (MusicBrainz Place, Wikidata, Discogs)</label>
+          <input id="studioSameAs" name="studioSameAs" type="text" placeholder="https://musicbrainz.org/place/..., https://www.wikidata.org/wiki/..." autocomplete="off">
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset class="fieldset-card">
+      <div class="fieldset-head">
+        <h2 class="fieldset-title">3. Production, Engineering &amp; Performer Credits</h2>
+        <button type="button" class="btn btn-small" id="add-credit-btn">+ Add credit</button>
+      </div>
+      <div id="credits-list" class="row-list"></div>
+    </fieldset>
+
+    <fieldset class="fieldset-card">
+      <div class="fieldset-head">
+        <h2 class="fieldset-title">4. Tracklist, ISRCs &amp; Per-Track Overrides</h2>
+        <button type="button" class="btn btn-small" id="add-track-btn">+ Add track</button>
+      </div>
+      <div id="tracks-list" class="row-list"></div>
+    </fieldset>
+  </form>
+</section>
+
+<section class="block" id="outputs-section" aria-live="polite">
+  <h2 class="label-h">live validation &amp; 6 exportable outputs</h2>
+
+  <div class="summary-bar" id="summary-bar">
+    <div>
+      <div class="verdict-head">
+        <span class="badge" id="verdict-badge">WARN</span>
+        <h3 class="verdict-title" id="verdict-title">Ready to generate credits</h3>
+      </div>
+      <div class="summary-stats" id="summary-stats"></div>
+    </div>
+    <div class="controls-row" style="margin-bottom:0">
+      <button type="button" class="btn btn-primary" id="copy-all-btn">Copy all text blocks</button>
+    </div>
+  </div>
+
+  <div class="issues-list" id="issues-list" hidden></div>
+
+  <div class="tabs-bar" role="tablist" aria-label="Credit output formats" id="output-tabs">
+    <button type="button" class="tab-btn" role="tab" data-tab="bandcamp" aria-selected="true">1. Bandcamp</button>
+    <button type="button" class="tab-btn" role="tab" data-tab="youtube" aria-selected="false">2. YouTube</button>
+    <button type="button" class="tab-btn" role="tab" data-tab="distributors" aria-selected="false">3. Distributors</button>
+    <button type="button" class="tab-btn" role="tab" data-tab="press" aria-selected="false">4. Press Sheet</button>
+    <button type="button" class="tab-btn" role="tab" data-tab="musicbrainzDiscogs" aria-selected="false">5. MusicBrainz &amp; Discogs</button>
+    <button type="button" class="tab-btn" role="tab" data-tab="jsonLd" aria-selected="false">6. Schema.org JSON-LD</button>
+  </div>
+
+  <div class="output-toolbar">
+    <div class="output-toolbar-left">
+      <span id="active-tab-desc">Bandcamp album and track credits block</span>
+      <label class="checkbox-inline" id="script-wrap-label" hidden>
+        <input type="checkbox" id="script-wrap-toggle" checked>
+        Wrap in <code>&lt;script type="application/ld+json"&gt;</code>
+      </label>
+    </div>
+    <div class="output-toolbar-actions">
+      <button type="button" class="btn btn-primary btn-small" id="copy-active-btn">Copy</button>
+      <button type="button" class="btn btn-small" id="download-active-btn">Download .txt</button>
+      <span class="status-flash" id="copy-status" aria-live="polite"></span>
+    </div>
+  </div>
+  <pre class="output-pre" id="output-preview"></pre>
+
+  <div class="routing-box" id="routing-box">
+    <p class="routing-lead">Still finishing a mix or master before release day? Send a rough mix to Tapetown Studio for a personal quote (DKK, EUR, or USD):</p>
+    <div class="routing-grid">
+      <div class="routing-card">
+        <div class="routing-name">Rasmus Bredvig</div>
+        <div class="routing-role">Producer and mixing engineer</div>
+        <p class="small">Raw, live, indie rock, post-punk, shoegaze, alternative, and live albums.</p>
+        <div class="routing-links">
+          <a href="https://www.tapetownstudio.com/online-mixing">Online mixing</a>
+          <a href="https://www.tapetownstudio.com/live-recording-mixing">Live album mixing</a>
+          <a href="https://www.tapetownstudio.com/rasmus-bredvig">Profile</a>
+        </div>
+      </div>
+      <div class="routing-card">
+        <div class="routing-name">Gustav Scheel</div>
+        <div class="routing-role">Mixing and mastering engineer</div>
+        <p class="small">Indie folk, Americana, indie pop, alternative mixing, and dynamic mastering.</p>
+        <div class="routing-links">
+          <a href="https://www.tapetownstudio.com/folk-country-mixing">Folk &amp; Americana mixing</a>
+          <a href="https://www.tapetownstudio.com/online-mastering">Online mastering</a>
+          <a href="https://www.tapetownstudio.com/gustav-scheel">Profile</a>
+        </div>
+      </div>
+    </div>
+    <p class="small muted">Every project is quoted individually after hearing a rough mix. Mastering is handled in-house (Gustav Scheel), and with Emil Thomsen at ET Mastering.</p>
+  </div>
+</section>
+
+<section class="block prose" id="credits-guide">
+  <h2 class="label-h">guide</h2>
+  <h2>How to credit mixing and mastering engineers on Bandcamp, YouTube, Spotify, Apple Music, and press releases</h2>
+  <p>Put full production and engineering names into every release channel on day one using the same spelling and URLs. In <a href="https://www.tapetownstudio.com/post/how-music-blogs-cover-live-sessions">Tapetown Studio's audit of 328 independent music press articles</a> across 19 countries, only 3% of live-session articles (8 of 214) and 21% of record articles (22 of 103) named who recorded or mixed the audio. Journalists, listeners, and metadata crawlers only carry forward credits that are visible where they copy your release info.</p>
+  <ul class="dash">
+    <li><strong>Bandcamp:</strong> Paste plain English role lines (<code>Produced by</code>, <code>Recorded by</code>, <code>Mixed by</code>, <code>Mastered by</code>) into the album credits field and include track-level overrides whenever a different engineer mixed or mastered a song.</li>
+    <li><strong>YouTube descriptions:</strong> Include the canonical engineer and studio lines with full <code>https://</code> URLs above the fold or in a dedicated <code>CREDITS</code> block, especially on filmed live sessions where writers embed the video directly.</li>
+    <li><strong>DistroKid, TuneCore, CD Baby, and Amuse:</strong> Submit Recording Engineer, Mixing Engineer, and Mastering Engineer roles alongside Producer and Performers. DistroKid keeps these in a separate post-upload <strong>Credits</strong> dashboard rather than the initial upload form. Apple Music (View Credits) and Tidal (Credits) display all engineering roles, while Spotify (Show Credits) currently focuses on Performed by, Written by, and Produced by.</li>
+    <li><strong>Press releases and one-sheets:</strong> Put a single copy-paste sentence in your one-sheet (for example, <code>Recorded and mixed by ... at ...; mastered by ...</code>) so blogs and radio producers do not have to hunt through attachments.</li>
+    <li><strong>MusicBrainz and Discogs:</strong> Add your release with its UPC/EAN barcode, ISRCs, and exact relationship types (<code>recorded at</code>, <code>recorded by</code>, <code>mixed by</code>, <code>mastered by</code>, <code>produced by</code>). Many music databases, fan sites, and AI systems read MusicBrainz and Discogs directly.</li>
+    <li><strong>Band website JSON-LD:</strong> Paste the generated <code>MusicAlbum</code> + <code>MusicRecording</code> JSON-LD block into your release page on Wix, Squarespace, WordPress, or Bandzoogle so search engines link the album, tracks, ISRCs, engineers, and studio cleanly via <code>sameAs</code> URLs.</li>
+  </ul>
+</section>
+
+<section class="block prose" id="faq">
+  <h2 class="label-h">questions</h2>
+  <h2>Frequently asked questions</h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3 class="faq-q">Is my release data uploaded to a server?</h3>
+      <p class="faq-a">No. All validation and formatting runs locally in your browser. Nothing is sent to a server, and the page loads zero accounts, tracking cookies, or analytics scripts. You can save and reload portable <code>release-credits.json</code> files directly on your own computer.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Why do mixing and mastering engineers disappear from streaming services and press reviews?</h3>
+      <p class="faq-a">Distributors hide engineering credit fields behind secondary menus (such as DistroKid's post-upload Credits page), Spotify does not consistently display mixing or mastering fields from DDEX feeds, and press releases often omit studio roles. In Tapetown Studio's audit of 328 independent music press articles, only 3% of live-session articles (8 of 214) and 21% of record articles (22 of 103) named an engineer.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Which streaming services actually show mixing and mastering credits?</h3>
+      <p class="faq-a">Apple Music (View Credits) and Tidal (Credits) display Producer, Recording Engineer, Mixing Engineer, Mastering Engineer, Assistant Engineer, and Performers when submitted via your distributor. Spotify (Show Credits) reliably surfaces Performed by, Written by, and Produced by, so entering full engineering roles still matters for Apple Music, Tidal, MusicBrainz, and future DSP updates.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Where do I paste the generated Schema.org MusicAlbum JSON-LD?</h3>
+      <p class="faq-a">Turn on the script tag wrapper option on the Schema.org JSON-LD tab and paste the block into the custom head or HTML embed code of your release page on Wix, Squarespace, WordPress, or Bandzoogle. Every empty field is omitted automatically so the markup validates cleanly.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">What does the ISRC and UPC validator check?</h3>
+      <p class="faq-a">The validator checks standard ISRC syntax (<code>CC-XXX-YY-NNNNN</code>), flags duplicate ISRCs across tracks, verifies the GS1 Modulo-10 check digit on 12-digit UPC-A and 13-digit EAN-13 barcodes, checks calendar validity on <code>YYYY-MM-DD</code> dates, and rejects malformed or unsafe URLs.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q">Can I use the same engine from the command line or in a studio portal?</h3>
+      <p class="faq-a">Yes. The core library is published under the MIT License as <a href="https://github.com/tapetown-audio/release-credits">@tapetown-audio/release-credits</a> and includes zero-dependency ESM modules, TypeScript definitions, and a <code>release-credits</code> CLI binary that reads and writes the same <code>release-credits.json</code> project file.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-links">
+    <a href="https://www.tapetownstudio.com/">Tapetown Studio</a>
+    <a href="https://www.tapetownstudio.com/online-mixing">Online mixing</a>
+    <a href="https://www.tapetownstudio.com/online-mastering">Online mastering</a>
+    <a href="https://prep.tapetownstudio.com/">Pre-Flight Checker</a>
+    <a href="https://sessions.tapetownstudio.com/">Sessions</a>
+    <a href="https://indielabels.tapetownstudio.com/">Indie Label Directory</a>
+    <a href="https://vinylpressing.tapetownstudio.com/">Vinyl Pressing Directory</a>
+    <a href="https://cassetteduplication.tapetownstudio.com/">Cassette Duplication Directory</a>
+    <a href="https://thereserve.dk/">The Reserve (2027)</a>
+    <a href="https://github.com/tapetown-audio/release-credits">GitHub (MIT)</a>
+  </div>
+  <p>Made by <a href="https://www.tapetownstudio.com/">Tapetown Studio</a>: mix studio in central Aarhus (open and operating), recording studio on Djursland, and building <a href="https://thereserve.dk/">The Reserve</a> at Friland on Djursland inside Mols Bjerge National Park (about 30 minutes from Aarhus, under 10 minutes from Aarhus Airport), opening in 2027.</p>
+</footer>
+
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "release-credits",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Release Credits Formatter & Schema.org MusicAlbum JSON-LD Generator (credits.tapetownstudio.com) and reusable @tapetown-audio/release-credits library + CLI.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test packages/core/test/release-credits.test.js",
+    "build": "node site/build.mjs",
+    "dev": "node site/build.mjs && python3 -m http.server 8789 --directory site/public",
+    "cli": "node packages/core/bin/release-credits.mjs"
+  }
+}
