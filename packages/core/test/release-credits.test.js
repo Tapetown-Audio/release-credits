@@ -146,7 +146,7 @@ test("Date, URL, and duration validation", () => {
   assert.equal(parseDuration("abc").valid, false);
 });
 
-test("Missing engineer warning references Tapetown empirical ~3% live-session press study", () => {
+test("Missing engineer warning references Tapetown live-session press study", () => {
   const minimal = {
     artistName: "Test Band",
     releaseTitle: "Demo Tape",
@@ -165,7 +165,7 @@ test("Missing engineer warning references Tapetown empirical ~3% live-session pr
   assert.match(engWarn.message, /Recording Engineer/);
   assert.match(engWarn.message, /Mixing Engineer/);
   assert.match(engWarn.message, /Mastering Engineer/);
-  assert.match(engWarn.fix, /3%/);
+  assert.match(engWarn.fix, /8 of 214 live-session articles/);
   assert.equal(engWarn.referenceUrl, PRESS_CREDIT_STUDY_URL);
 });
 
@@ -220,7 +220,8 @@ test("Full Indie EP fixture passes validation cleanly and renders all 6 formatte
   const mixRow = matrix.roles.find((r) => r.roleId === "mixingEngineer");
   assert.equal(mixRow.dsps.appleMusic, true);
   assert.equal(mixRow.dsps.tidal, true);
-  assert.equal(mixRow.dsps.spotify, false);
+  assert.equal(mixRow.dsps.spotify, true);
+  assert.match(dist, /Spotify \(Song Credits\): since November 2025/);
 
   // 4. Press Release / One-Sheet
   assert.match(res.outputs.press, /PRESS ONE-SHEET CREDITS/);

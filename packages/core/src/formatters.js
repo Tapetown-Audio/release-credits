@@ -344,7 +344,7 @@ export function buildDistributorMatrix(input) {
       dsps: {
         appleMusic: true,
         tidal: true,
-        spotify: false,
+        spotify: true,
       },
     },
     {
@@ -358,7 +358,7 @@ export function buildDistributorMatrix(input) {
       dsps: {
         appleMusic: true,
         tidal: true,
-        spotify: false,
+        spotify: true,
       },
     },
     {
@@ -372,7 +372,7 @@ export function buildDistributorMatrix(input) {
       dsps: {
         appleMusic: true,
         tidal: true,
-        spotify: false,
+        spotify: true,
       },
     },
     {
@@ -386,7 +386,7 @@ export function buildDistributorMatrix(input) {
       dsps: {
         appleMusic: true,
         tidal: true,
-        spotify: false,
+        spotify: true,
       },
     },
     {
@@ -448,8 +448,8 @@ export function formatDistributorChecklist(input) {
   lines.push("DSP CREDIT DISPLAY GUIDE");
   lines.push("- Apple Music (View Credits): displays Producer, Recording, Mixing, Mastering, Assistant Engineer, and Performers.");
   lines.push("- Tidal (Credits): displays Producer, Recording, Mixing, Mastering, Assistant Engineer, and Performers.");
-  lines.push("- Spotify (Show Credits): displays Performed by, Written by, and Produced by; does not consistently surface Mixing or Mastering Engineer fields from DDEX.");
-  lines.push("- Recommendation: enter all engineering roles anyway so Apple Music, Tidal, and future DSP updates receive full DDEX metadata.");
+  lines.push("- Spotify (Song Credits): since November 2025 shows producers and engineers as well as performers and songwriters, as delivered by your label or distributor.");
+  lines.push("- Recommendation: enter every engineering role. The services can only show what your distributor sends them.");
 
   const populatedRoles = matrix.roles.filter((row) => row.names.length > 0);
   const missingRoles = matrix.roles.filter(
