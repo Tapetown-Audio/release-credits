@@ -1,5 +1,7 @@
 # release-credits (`@tapetown-audio/release-credits`)
 
+Release Credits takes one set of credits for an album, EP, single or live session and formats it for Bandcamp, YouTube descriptions, distributor forms, press sheets, MusicBrainz, Discogs and your own website. Use it at [credits.tapetownstudio.com](https://credits.tapetownstudio.com/).
+
 Zero-dependency release credits validator, formatter, CLI, and browser app (`credits.tapetownstudio.com`) from [Tapetown Studio](https://www.tapetownstudio.com/).
 
 Enter your album, EP, single, or live session metadata once and generate six clean, ready-to-paste outputs:
@@ -13,7 +15,7 @@ Enter your album, EP, single, or live session metadata once and generate six cle
 
 ## Why this exists
 
-In [Tapetown Studio's audit of 328 independent music press articles across 19 countries](https://www.tapetownstudio.com/post/how-music-blogs-cover-live-sessions), only 3% of live-session articles (8 of 214) and 21% of record articles (22 of 103) named who recorded or mixed the audio. Distributors also hide engineering fields behind post-upload menus, and bands rarely have time to retype credits six different ways on release week.
+In [Tapetown Studio's audit of 328 independent music press articles across 19 countries](https://www.tapetownstudio.com/post/how-music-blogs-cover-live-sessions), 8 of 214 live-session articles and 22 of 103 record articles named who recorded or mixed the audio. Distributors also hide engineering fields behind post-upload menus, and bands rarely have time to retype credits six different ways on release week.
 
 `release-credits` solves that with one portable `release-credits.json` file that runs 100% locally with zero accounts, zero uploads, and zero tracking.
 
@@ -29,15 +31,18 @@ In [Tapetown Studio's audit of 328 independent music press articles across 19 co
 ## Quick start (CLI)
 
 ```sh
+# Not on npm: clone it and run it with Node.js 18+
+git clone https://github.com/Tapetown-Audio/release-credits.git
+
 # 1. Create an example release-credits.json file
-npx @tapetown-audio/release-credits --init release-credits.json
+node release-credits/packages/core/bin/release-credits.mjs --init release-credits.json
 
 # 2. Print a single format to stdout
-npx @tapetown-audio/release-credits release-credits.json --format bandcamp
-npx @tapetown-audio/release-credits release-credits.json --format jsonld
+node release-credits/packages/core/bin/release-credits.mjs release-credits.json --format bandcamp
+node release-credits/packages/core/bin/release-credits.mjs release-credits.json --format jsonld
 
 # 3. Export all 6 formats into a folder
-npx @tapetown-audio/release-credits release-credits.json --out ./credits-export
+node release-credits/packages/core/bin/release-credits.mjs release-credits.json --out ./credits-export
 ```
 
 ## Quick start (JavaScript / TypeScript)

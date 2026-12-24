@@ -457,7 +457,7 @@ export function validateRelease(input) {
     validateCreditList(track.credits, `tracks[${i}].credits`);
   });
 
-  // Missing audio engineer warnings (linked to Tapetown's empirical ~3% live-session press study)
+  // Missing audio engineer warnings (linked to Tapetown's live-session press study)
   const missingEngineers = [];
   if (!rolesPresent.has("recordingEngineer")) missingEngineers.push("Recording Engineer");
   if (!rolesPresent.has("mixingEngineer")) missingEngineers.push("Mixing Engineer");
@@ -468,7 +468,7 @@ export function validateRelease(input) {
       code: "MISSING_ENGINEER_CREDITS",
       field: "credits",
       message: `Missing engineering role(s): ${missingEngineers.join(", ")}.`,
-      fix: `Add who recorded, mixed, and mastered the release. In Tapetown Studio's audit of 328 independent music press articles, only 3% of live-session articles (8 of 214) and 21% of record articles (22 of 103) named an engineer (${PRESS_CREDIT_STUDY_URL}). Putting engineer names in Bandcamp, YouTube, distributor credits, and press sheets keeps them attached when blogs and databases copy your release info.`,
+      fix: `Add who recorded, mixed, and mastered the release. In Tapetown Studio's audit of 328 independent music press articles, 8 of 214 live-session articles and 22 of 103 record articles named an engineer (${PRESS_CREDIT_STUDY_URL}). Putting engineer names in Bandcamp, YouTube, distributor credits, and press sheets keeps them attached when blogs and databases copy your release info.`,
       referenceUrl: PRESS_CREDIT_STUDY_URL,
     });
   }
